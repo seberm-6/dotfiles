@@ -1,1 +1,5 @@
 .DS_Store
+**/.luarc.json
+**/lazy-lock.json
+**/local.lua
+**/obsidian.lua
